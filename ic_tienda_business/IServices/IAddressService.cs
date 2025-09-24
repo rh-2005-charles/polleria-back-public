@@ -1,0 +1,15 @@
+using ic_tienda_business.Dtos.Requests;
+using ic_tienda_business.Dtos.Responses;
+
+namespace ic_tienda_business.IServices
+{
+    public interface IAddressService
+    {
+        Task<AddressResponse> GetByIdAsync(int id);
+        Task<AddressResponse> AddAsync(AddressRequest addressRequest);
+        Task<AddressResponse> UpdateAsync(int id, AddressRequest addressRequest);
+
+        Task<bool> DeteleAsync(int addressId, int customerId);
+
+    }
+}
